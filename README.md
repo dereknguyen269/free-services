@@ -504,6 +504,7 @@ These cost $0 to download but need a server. A small VPS or a home server typica
 | [RabbitMQ](https://www.rabbitmq.com/) | Cloud queues | Message broker |
 | [Valkey](https://valkey.io/) | Redis | Open-source Redis fork |
 | [n8n](https://n8n.io/) | Zapier | Workflow automation |
+| [SiteWatcher](https://github.com/NikKurkov/sitewatcher) | UptimeRobot | Self-hosted HTTP and expiry checks with public status pages |
 | [Appwrite](https://appwrite.io/) | Firebase | Backend-as-a-service |
 
 ---
