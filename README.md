@@ -102,7 +102,8 @@ Code + CI      → GitHub + GitHub Actions
 * Workers + Postgres: use **Cloudflare Hyperdrive** (or a pooled connection string) or you will exhaust database connections.
 * Supabase free projects pause after about a week of inactivity. Fine for dev, risky for production.
 * Vercel's free Hobby plan is for non-commercial use. A paying SaaS needs Pro or a different host.
-* Resend's free plan has a daily send cap that password-reset spikes can hit.
+* Resend caps transactional email at 100 sends per day.
+* Cloudflare R2 requires subscription checkout and bills usage beyond the free allowance.
 
 ## 🤖 $0 AI Stack
 
@@ -129,7 +130,7 @@ Analytics      → Cloudflare Web Analytics / Umami Cloud
 Forms          → Tally / Formspree
 ```
 
-**Where you hit the wall:** almost nowhere. Build-minute limits are the first thing you will notice on large sites.
+**Where you hit the wall:** Cloudflare Pages Free allows 500 builds per month. Use GitHub Pages for docs or project sites. Its terms prohibit hosting online businesses, e-commerce sites, and commercial SaaS.
 
 ## 🔌 $0 API Stack
 
@@ -188,18 +189,18 @@ Many paid tools offer free plans for open source projects. Always check each ven
 
 | Service | Type | Free | Limits (best known) | Card | Verified |
 | ------- | ---- | ---- | ------------------- | ---- | -------- |
-| [Cloudflare Pages](https://pages.cloudflare.com/) | Static / full-stack | 🟢 | Unlimited bandwidth, limited builds per month | ❌ | ⏳ |
-| [Cloudflare Workers](https://workers.cloudflare.com/) | Serverless / edge | 🟢⚡ | ~100k requests/day, short CPU time per request | ❌ | ⏳ |
+| [Cloudflare Pages](https://developers.cloudflare.com/pages/platform/limits/) | Static / full-stack | 🟢⚡ | 500 builds/month, 1 concurrent build | ❌ | 2026-12-01 |
+| [Cloudflare Workers](https://developers.cloudflare.com/workers/platform/limits/) | Serverless / edge | 🟢⚡ | 100,000 requests/day, 10 ms of CPU time per invocation | ❌ | 2026-12-01 |
 | [Vercel](https://vercel.com/) | Frontend | 🟢⚡ | Hobby plan is **non-commercial only**; bandwidth and function limits | ❌ | ⏳ |
 | [Netlify](https://www.netlify.com/) | Frontend | 🟢⚡ | Credit-based free plan covering builds, bandwidth, functions | ❌ | ⏳ |
 | [Render](https://render.com/) | App hosting | 🟢😴 | Free web services sleep when idle; free Postgres expires | ❌ | ⏳ |
 | [Koyeb](https://www.koyeb.com/) | Containers | 🟢⚡ | One small free instance | ⚠️ varies | ⏳ |
-| [GitHub Pages](https://pages.github.com/) | Static | 🟢 | Small site size cap, soft bandwidth cap, no server code | ❌ | ⏳ |
+| [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits) | Static | 🟢⚡ | 1 GB published site size, 100 GB/month soft bandwidth limit. Hosting online businesses, e-commerce sites, or commercial SaaS is prohibited | ❌ | 2026-12-01 |
 | [Deno Deploy](https://deno.com/deploy) | Serverless | 🟢⚡ | Request and bandwidth limits | ❌ | ⏳ |
 | [Google Cloud Run](https://cloud.google.com/run) | Containers | 🟢⚡💳 | Monthly free request and compute allowance | 💳 | ⏳ |
-| [Railway](https://railway.com/) | Cloud | 🔵 | Trial credits, then paid | 💳 | ⏳ |
+| [Railway](https://railway.com/pricing) | Cloud | 🟢⚡ | $1 in recurring monthly usage credits after the initial $5 trial credit. Services wake on request | ❌ | 2026-12-01 |
 | [Fly.io](https://fly.io/) | Cloud | 🔵 | Pay-as-you-go for new accounts, no standing free plan | 💳 | ⏳ |
-| [Prisma Compute](https://www.prisma.io/compute) | TypeScript apps | 🟢⚡ | 1M requests/month; Node.js, Bun and Next.js next to Prisma Postgres; scales to zero when idle | ❌ | 2026-10-08 |
+| [Prisma Compute](https://www.prisma.io/pricing) | TypeScript apps | 🟢⚡😴 | 1M requests, 4 vCPU-hours, 360 GB-hours of memory, and 10 GB outbound bandwidth per month. Scales to zero when idle | ❌ | 2026-12-01 |
 | [deed.page](https://deed.page/pricing) | Static (HTTP API / MCP) | 🟢⚡ | 25 sites, 25 MB per site, 60 publishes/hour; one HTTP request publishes, no account or build step; sites do not expire or sleep | ❌ | 2026-10-23 |
 
 ---
@@ -208,9 +209,9 @@ Many paid tools offer free plans for open source projects. Always check each ven
 
 | Service | Engine | Free | Limits (best known) | Notes | Verified |
 | ------- | ------ | ---- | ------------------- | ----- | -------- |
-| [Supabase](https://supabase.com/) | PostgreSQL | 🟢😴 | ~500 MB DB, limited active projects | Pauses after about a week idle | ⏳ |
+| [Supabase](https://supabase.com/pricing) | PostgreSQL | 🟢😴 | 500 MB database per project, 2 active free projects | Projects pause after 1 week of inactivity | 2026-12-01 |
 | [Neon](https://neon.tech/) | PostgreSQL | 🟢😴 | ~0.5 GB per project | Scales to zero, cold start on first query | ⏳ |
-| [Prisma Postgres](https://www.prisma.io/postgres) | PostgreSQL | 🟢⚡ | 1.01 GB storage, 200k operations/month, up to 50 databases | Zero cold starts; no credit card | 2026-10-08 |
+| [Prisma Postgres](https://www.prisma.io/pricing) | PostgreSQL | 🟢⚡ | 2 GB included storage, 200,000 operations/month, up to 50 databases | No card. Backups require a paid plan | 2026-12-01 |
 | [Aiven](https://aiven.io/) | PostgreSQL / MySQL / Valkey | 🟢⚡ | Single small node | Good for learning | ⏳ |
 | [CockroachDB](https://www.cockroachlabs.com/) | Distributed SQL | 🟢⚡ | Free Basic tier with monthly usage allowance | Postgres-compatible | ⏳ |
 | [Nile](https://www.thenile.dev/) | PostgreSQL | 🟢⚡ | Free tier for multi-tenant apps | Tenant-aware Postgres | ⏳ |
@@ -226,9 +227,9 @@ Many paid tools offer free plans for open source projects. Always check each ven
 
 | Service | Free | Limits (best known) | Notes | Verified |
 | ------- | ---- | ------------------- | ----- | -------- |
-| [Supabase Auth](https://supabase.com/auth) | 🟢 | Tens of thousands of MAU on the free plan | Tied to Supabase | ⏳ |
+| [Supabase Auth](https://supabase.com/pricing) | 🟢 | 50,000 monthly active users | Uses the Supabase Free project, which pauses after 1 week of inactivity | 2026-12-01 |
 | [Firebase Authentication](https://firebase.google.com/products/auth) | 🟢 | Generous MAU on the basic plan | Phone auth is metered | ⏳ |
-| [Clerk](https://clerk.com/) | 🟢⚡ | ~10k MAU | Hosted UI components | ⏳ |
+| [Clerk](https://clerk.com/pricing) | 🟢⚡ | 50,000 monthly retained users per app | A user counts after returning at least 24 hours after signup | 2026-12-01 |
 | [Auth0](https://auth0.com/) | 🟢⚡ | Tens of thousands of MAU | Feature-limited free plan | ⏳ |
 | [Better Auth](https://www.better-auth.com/) | 🟢🏠 | Library, no MAU limit | You own the data and the database | ⏳ |
 | [Auth.js](https://authjs.dev/) | 🟢🏠 | Library, no MAU limit | Self-managed | ⏳ |
@@ -239,8 +240,8 @@ Many paid tools offer free plans for open source projects. Always check each ven
 
 | Service | Free | Limits (best known) | Notes | Verified |
 | ------- | ---- | ------------------- | ----- | -------- |
-| [Cloudflare R2](https://www.cloudflare.com/developer-platform/r2/) | 🟢⚡ | ~10 GB storage, **zero egress fees** | S3-compatible | ⏳ |
-| [Supabase Storage](https://supabase.com/storage) | 🟢⚡ | ~1 GB on the free plan | Tied to Supabase | ⏳ |
+| [Cloudflare R2](https://developers.cloudflare.com/r2/pricing/) | 🟢⚡ | 10 GB-months of Standard storage, 1M Class A and 10M Class B operations/month | 💳 Subscription checkout required, overages billed, free direct egress | 2026-12-01 |
+| [Supabase Storage](https://supabase.com/pricing) | 🟢⚡ | 1 GB of file storage | Uses the Supabase Free project, which pauses after 1 week of inactivity | 2026-12-01 |
 | [Firebase Storage](https://firebase.google.com/products/storage) | ⚡💳 | Requires the paid plan for new projects | Check current terms | ⏳ |
 | [Backblaze B2](https://www.backblaze.com/cloud-storage) | 🟢⚡ | ~10 GB free | S3-compatible | ⏳ |
 | [Cloudinary](https://cloudinary.com/) | 🟢⚡ | Monthly credit allowance | Image/video transforms | ⏳ |
@@ -251,7 +252,7 @@ Many paid tools offer free plans for open source projects. Always check each ven
 
 | Service | Free | Limits (best known) | Notes | Verified |
 | ------- | ---- | ------------------- | ----- | -------- |
-| [Resend](https://resend.com/) | 🟢⚡ | A few thousand emails/month, daily cap | Best developer experience | ⏳ |
+| [Resend](https://resend.com/pricing) | 🟢⚡ | 3,000 transactional emails/month, capped at 100/day | 30-day data retention | 2026-12-01 |
 | [Brevo](https://www.brevo.com/) | 🟢⚡ | Daily send cap | Includes marketing email | ⏳ |
 | [Mailgun](https://www.mailgun.com/) | 🟢⚡ | Small daily cap | Check current free plan | ⏳ |
 | [Amazon SES](https://aws.amazon.com/ses/) | 🔵 | New-account credit model | Cheapest at scale | ⏳ |
@@ -350,9 +351,11 @@ Many paid tools offer free plans for open source projects. Always check each ven
 | Service | Free | Limits (best known) | Notes | Verified |
 | ------- | ---- | ------------------- | ----- | -------- |
 | [Upstash Redis](https://upstash.com/) | 🟢⚡ | Monthly command cap | HTTP API, works from Workers | ⏳ |
-| [Upstash Kafka / QStash](https://upstash.com/) | 🟢⚡ | Small monthly allowance | Serverless messaging | ⏳ |
-| [Cloudflare KV](https://developers.cloudflare.com/kv/) | 🟢⚡ | Daily read/write caps | Eventually consistent | ⏳ |
-| [Cloudflare Queues](https://developers.cloudflare.com/queues/) | 🟢⚡ | Free-tier operations | Workers only | ⏳ |
+| [Upstash QStash](https://upstash.com/pricing/qstash) | 🟢⚡ | 1,000 messages/day | No card. HTTP message delivery with retries that count toward the quota | 2026-12-01 |
+| [Cloudflare KV](https://developers.cloudflare.com/kv/platform/limits/) | 🟢⚡ | 100,000 reads/day, 1,000 writes/day to different keys, 1 GB storage | Eventually consistent | 2026-12-01 |
+| [Cloudflare Queues](https://developers.cloudflare.com/queues/platform/pricing/) | 🟢⚡ | 10,000 standard operations/day | Sends, reads, and deletes count separately | 2026-12-01 |
+
+> **Removed:** [Upstash Kafka was discontinued](https://upstash.com/blog/workflow-kafka). QStash delivers messages over HTTP.
 
 > 🏠 **Moved to self-host:** RabbitMQ, Valkey.
 
@@ -520,7 +523,7 @@ These cost $0 to download but need a server. A small VPS or a home server typica
 | Algolia | Meilisearch, Typesense (self-host) |
 | AWS | Cloudflare, Render, Koyeb |
 | Stripe | Lemon Squeezy, Paddle, Creem (merchant of record) |
-| Heroku | Render, Koyeb, Railway (credits) |
+| Heroku | Render, Koyeb, Railway (recurring usage credits) |
 | OpenAI API | Gemini, Groq, Cerebras, Mistral |
 | Google Analytics | PostHog, Umami, Cloudflare Web Analytics |
 

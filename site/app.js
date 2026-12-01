@@ -83,11 +83,13 @@ function allServices() {
 function match(s) {
   const q = state.q.trim().toLowerCase();
   if (state.cat && s._cat !== state.cat) return false;
-  if (state.badge) {
+  const requiresCard = s.card === true || (s.free || "").includes("💳");
+  if (state.badge === "💳" && !requiresCard) return false;
+  if (state.badge && state.badge !== "💳") {
     const hay = `${s.free || ""} ${s.limits || ""} ${s.notes || ""}`;
     if (!hay.includes(state.badge)) return false;
   }
-  if (state.noCard && (s.card === true || String(s.free || "").includes("💳"))) return false;
+  if (state.noCard && (s.card !== false || requiresCard)) return false;
   if (q) {
     const hay = `${s.name} ${s.url || ""} ${s.type || ""} ${s.limits || ""} ${s.notes || ""} ${s._catName} ${s._group || ""}`.toLowerCase();
     if (!hay.includes(q)) return false;

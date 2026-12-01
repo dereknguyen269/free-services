@@ -70,7 +70,7 @@ DNS / CDN      → Cloudflare
 Code + CI      → GitHub + GitHub Actions
 ```
 
-**Điểm sẽ chạm giới hạn:** Workers kết nối Postgres cần Hyperdrive hoặc connection pool; dự án Supabase miễn phí có thể tạm dừng sau thời gian không hoạt động; Vercel Hobby không dành cho SaaS thương mại; email reset mật khẩu có thể nhanh chóng chạm giới hạn gửi hằng ngày.
+**Điểm sẽ chạm giới hạn:** Workers kết nối Postgres cần Hyperdrive hoặc connection pool; dự án Supabase miễn phí có thể tạm dừng sau thời gian không hoạt động; Vercel Hobby không dành cho SaaS thương mại; Resend giới hạn 100 email giao dịch mỗi ngày. Cloudflare R2 yêu cầu đăng ký gói và tính phí khi vượt hạn mức miễn phí.
 
 ## 🤖 Stack AI $0
 
@@ -97,7 +97,7 @@ Analytics      → Cloudflare Web Analytics / Umami Cloud
 Forms          → Tally / Formspree
 ```
 
-Với website nhỏ, giới hạn build thường là vấn đề đầu tiên bạn gặp; hosting và bandwidth thường đủ dùng.
+Cloudflare Pages miễn phí cho phép 500 lượt build mỗi tháng. GitHub Pages phù hợp với tài liệu và trang dự án. Điều khoản của GitHub Pages cấm dùng dịch vụ để lưu trữ trang kinh doanh trực tuyến, thương mại điện tử và SaaS thương mại.
 
 ## 🔌 Stack API $0
 

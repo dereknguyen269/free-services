@@ -1,7 +1,7 @@
 # Source of truth for free-services site + README
 # See ROADMAP.md — README tables should mirror this file.
 meta:
-  updated: "2026-10-08"
+  updated: "2026-12-01"
   repo: "https://github.com/dereknguyen269/free-services"
   pages_url: "https://dereknguyen269.github.io/free-services/"
 
@@ -37,7 +37,7 @@ stacks:
       - "Workers + Postgres: use Cloudflare Hyperdrive (or a pooled connection string) or you will exhaust database connections."
       - "Supabase free projects pause after about a week of inactivity. Fine for dev, risky for production."
       - "Vercel's free Hobby plan is for non-commercial use. A paying SaaS needs Pro or a different host."
-      - "Resend's free plan has a daily send cap that password-reset spikes can hit."
+      - "Resend caps transactional email at 100 sends per day. Cloudflare R2 requires subscription checkout and bills usage beyond the free allowance."
   - id: ai
     emoji: "🤖"
     name: "$0 AI Stack"
@@ -64,7 +64,7 @@ stacks:
       - { layer: "Analytics", pick: "Cloudflare Web Analytics / Umami Cloud" }
       - { layer: "Forms", pick: "Tally / Formspree" }
     walls:
-      - "Almost nowhere. Build-minute limits are the first thing you will notice on large sites."
+      - "Cloudflare Pages Free allows 500 builds per month. Use GitHub Pages for docs or project sites. Its terms prohibit hosting online businesses, e-commerce sites, and commercial SaaS."
   - id: api
     emoji: "🔌"
     name: "$0 API Stack"
@@ -122,24 +122,26 @@ categories:
     emoji: "☁️"
     name: "Hosting"
     services:
-      - { name: "Cloudflare Pages", url: "https://pages.cloudflare.com/", type: "Static / full-stack", free: "🟢", limits: "Unlimited bandwidth, limited builds per month", card: false, verified: "⏳" }
-      - { name: "Cloudflare Workers", url: "https://workers.cloudflare.com/", type: "Serverless / edge", free: "🟢⚡", limits: "~100k requests/day, short CPU time per request", card: false, verified: "⏳" }
+      - { name: "Cloudflare Pages", url: "https://developers.cloudflare.com/pages/platform/limits/", type: "Static / full-stack", free: "🟢⚡", limits: "500 builds/month, 1 concurrent build", card: false, verified: "2026-12-01" }
+      - { name: "Cloudflare Workers", url: "https://developers.cloudflare.com/workers/platform/limits/", type: "Serverless / edge", free: "🟢⚡", limits: "100,000 requests/day, 10 ms of CPU time per invocation", card: false, verified: "2026-12-01" }
       - { name: "Vercel", url: "https://vercel.com/", type: "Frontend", free: "🟢⚡", limits: "Hobby plan is non-commercial only; bandwidth and function limits", card: false, verified: "⏳" }
       - { name: "Netlify", url: "https://www.netlify.com/", type: "Frontend", free: "🟢⚡", limits: "Credit-based free plan covering builds, bandwidth, functions", card: false, verified: "⏳" }
       - { name: "Render", url: "https://render.com/", type: "App hosting", free: "🟢😴", limits: "Free web services sleep when idle; free Postgres expires", card: false, verified: "⏳" }
       - { name: "Koyeb", url: "https://www.koyeb.com/", type: "Containers", free: "🟢⚡", limits: "One small free instance", card: "varies", verified: "⏳" }
-      - { name: "GitHub Pages", url: "https://pages.github.com/", type: "Static", free: "🟢", limits: "Small site size cap, soft bandwidth cap, no server code", card: false, verified: "⏳" }
+      - { name: "GitHub Pages", url: "https://docs.github.com/en/pages/getting-started-with-github-pages/github-pages-limits", type: "Static", free: "🟢⚡", limits: "1 GB published site size, 100 GB/month soft bandwidth limit", card: false, verified: "2026-12-01", notes: "Hosting online businesses, e-commerce sites, or commercial SaaS is prohibited" }
       - { name: "Deno Deploy", url: "https://deno.com/deploy", type: "Serverless", free: "🟢⚡", limits: "Request and bandwidth limits", card: false, verified: "⏳" }
       - { name: "Google Cloud Run", url: "https://cloud.google.com/run", type: "Containers", free: "🟢⚡💳", limits: "Monthly free request and compute allowance", card: true, verified: "⏳" }
-      - { name: "Railway", url: "https://railway.com/", type: "Cloud", free: "🔵", limits: "Trial credits, then paid", card: true, verified: "⏳" }
+      - { name: "Railway", url: "https://railway.com/pricing", type: "Cloud", free: "🟢⚡", limits: "$1 in recurring monthly usage credits after the initial $5 trial credit", card: false, verified: "2026-12-01", notes: "Services wake on request" }
       - { name: "Fly.io", url: "https://fly.io/", type: "Cloud", free: "🔵", limits: "Pay-as-you-go for new accounts, no standing free plan", card: true, verified: "⏳" }
+      - { name: "Prisma Compute", url: "https://www.prisma.io/pricing", type: "TypeScript apps", free: "🟢⚡😴", limits: "1M requests, 4 vCPU-hours, 360 GB-hours of memory, and 10 GB outbound bandwidth per month", card: false, verified: "2026-12-01", notes: "Scales to zero when idle" }
       - { name: "deed.page", url: "https://deed.page/pricing", type: "Static (HTTP API / MCP)", free: "🟢⚡", limits: "25 sites, 25 MB per site, 60 publishes/hour; one HTTP request publishes, no account or build step", notes: "Static files only. Sites do not expire or sleep", card: false, verified: "2026-10-23" }
   - id: databases
     emoji: "💾"
     name: "Databases"
     services:
-      - { name: "Supabase", url: "https://supabase.com/", type: "PostgreSQL", free: "🟢😴", limits: "~500 MB DB, limited active projects", notes: "Pauses after about a week idle", verified: "⏳" }
+      - { name: "Supabase", url: "https://supabase.com/pricing", type: "PostgreSQL", free: "🟢😴", limits: "500 MB database per project, 2 active free projects", notes: "Projects pause after 1 week of inactivity", verified: "2026-12-01" }
       - { name: "Neon", url: "https://neon.tech/", type: "PostgreSQL", free: "🟢😴", limits: "~0.5 GB per project", notes: "Scales to zero, cold start on first query", verified: "⏳" }
+      - { name: "Prisma Postgres", url: "https://www.prisma.io/pricing", type: "PostgreSQL", free: "🟢⚡", limits: "2 GB included storage, 200,000 operations/month, up to 50 databases", card: false, verified: "2026-12-01", notes: "Backups require a paid plan" }
       - { name: "Aiven", url: "https://aiven.io/", type: "PostgreSQL / MySQL / Valkey", free: "🟢⚡", limits: "Single small node", notes: "Good for learning", verified: "⏳" }
       - { name: "CockroachDB", url: "https://www.cockroachlabs.com/", type: "Distributed SQL", free: "🟢⚡", limits: "Free Basic tier with monthly usage allowance", notes: "Postgres-compatible", verified: "⏳" }
       - { name: "Nile", url: "https://www.thenile.dev/", type: "PostgreSQL", free: "🟢⚡", limits: "Free tier for multi-tenant apps", notes: "Tenant-aware Postgres", verified: "⏳" }
@@ -150,9 +152,9 @@ categories:
     emoji: "🔐"
     name: "Authentication"
     services:
-      - { name: "Supabase Auth", url: "https://supabase.com/auth", free: "🟢", limits: "Tens of thousands of MAU on the free plan", notes: "Tied to Supabase", verified: "⏳" }
+      - { name: "Supabase Auth", url: "https://supabase.com/pricing", free: "🟢", limits: "50,000 monthly active users", notes: "Uses the Supabase Free project, which pauses after 1 week of inactivity", verified: "2026-12-01" }
       - { name: "Firebase Authentication", url: "https://firebase.google.com/products/auth", free: "🟢", limits: "Generous MAU on the basic plan", notes: "Phone auth is metered", verified: "⏳" }
-      - { name: "Clerk", url: "https://clerk.com/", free: "🟢⚡", limits: "~10k MAU", notes: "Hosted UI components", verified: "⏳" }
+      - { name: "Clerk", url: "https://clerk.com/pricing", free: "🟢⚡", limits: "50,000 monthly retained users per app", notes: "A user counts after returning at least 24 hours after signup", verified: "2026-12-01" }
       - { name: "Auth0", url: "https://auth0.com/", free: "🟢⚡", limits: "Tens of thousands of MAU", notes: "Feature-limited free plan", verified: "⏳" }
       - { name: "Better Auth", url: "https://www.better-auth.com/", free: "🟢🏠", limits: "Library, no MAU limit", notes: "You own the data and the database", verified: "⏳" }
       - { name: "Auth.js", url: "https://authjs.dev/", free: "🟢🏠", limits: "Library, no MAU limit", notes: "Self-managed", verified: "⏳" }
@@ -160,8 +162,8 @@ categories:
     emoji: "📦"
     name: "Storage"
     services:
-      - { name: "Cloudflare R2", url: "https://www.cloudflare.com/developer-platform/r2/", free: "🟢⚡", limits: "~10 GB storage, zero egress fees", notes: "S3-compatible", verified: "⏳" }
-      - { name: "Supabase Storage", url: "https://supabase.com/storage", free: "🟢⚡", limits: "~1 GB on the free plan", notes: "Tied to Supabase", verified: "⏳" }
+      - { name: "Cloudflare R2", url: "https://developers.cloudflare.com/r2/pricing/", free: "🟢⚡", limits: "10 GB-months of Standard storage, 1M Class A and 10M Class B operations/month", notes: "Subscription checkout required, overages billed, free direct egress", verified: "2026-12-01", card: true }
+      - { name: "Supabase Storage", url: "https://supabase.com/pricing", free: "🟢⚡", limits: "1 GB of file storage", notes: "Uses the Supabase Free project, which pauses after 1 week of inactivity", verified: "2026-12-01" }
       - { name: "Firebase Storage", url: "https://firebase.google.com/products/storage", free: "⚡💳", limits: "Requires the paid plan for new projects", notes: "Check current terms", verified: "⏳" }
       - { name: "Backblaze B2", url: "https://www.backblaze.com/cloud-storage", free: "🟢⚡", limits: "~10 GB free", notes: "S3-compatible", verified: "⏳" }
       - { name: "Cloudinary", url: "https://cloudinary.com/", free: "🟢⚡", limits: "Monthly credit allowance", notes: "Image/video transforms", verified: "⏳" }
@@ -169,7 +171,7 @@ categories:
     emoji: "📧"
     name: "Email"
     services:
-      - { name: "Resend", url: "https://resend.com/", free: "🟢⚡", limits: "A few thousand emails/month, daily cap", notes: "Best developer experience", verified: "⏳" }
+      - { name: "Resend", url: "https://resend.com/pricing", free: "🟢⚡", limits: "3,000 transactional emails/month, capped at 100/day", notes: "30-day data retention", verified: "2026-12-01" }
       - { name: "Brevo", url: "https://www.brevo.com/", free: "🟢⚡", limits: "Daily send cap", notes: "Includes marketing email", verified: "⏳" }
       - { name: "Mailgun", url: "https://www.mailgun.com/", free: "🟢⚡", limits: "Small daily cap", notes: "Check current free plan", verified: "⏳" }
       - { name: "Amazon SES", url: "https://aws.amazon.com/ses/", free: "🔵", limits: "New-account credit model", notes: "Cheapest at scale", verified: "⏳" }
@@ -243,9 +245,9 @@ categories:
     name: "Cache & Queues"
     services:
       - { name: "Upstash Redis", url: "https://upstash.com/", free: "🟢⚡", limits: "Monthly command cap", notes: "HTTP API, works from Workers", verified: "⏳" }
-      - { name: "Upstash Kafka / QStash", url: "https://upstash.com/", free: "🟢⚡", limits: "Small monthly allowance", notes: "Serverless messaging", verified: "⏳" }
-      - { name: "Cloudflare KV", url: "https://developers.cloudflare.com/kv/", free: "🟢⚡", limits: "Daily read/write caps", notes: "Eventually consistent", verified: "⏳" }
-      - { name: "Cloudflare Queues", url: "https://developers.cloudflare.com/queues/", free: "🟢⚡", limits: "Free-tier operations", notes: "Workers only", verified: "⏳" }
+      - { name: "Upstash QStash", url: "https://upstash.com/pricing/qstash", free: "🟢⚡", limits: "1,000 messages/day", notes: "HTTP message delivery with retries that count toward the quota", verified: "2026-12-01", card: false }
+      - { name: "Cloudflare KV", url: "https://developers.cloudflare.com/kv/platform/limits/", free: "🟢⚡", limits: "100,000 reads/day, 1,000 writes/day to different keys, 1 GB storage", notes: "Eventually consistent", verified: "2026-12-01" }
+      - { name: "Cloudflare Queues", url: "https://developers.cloudflare.com/queues/platform/pricing/", free: "🟢⚡", limits: "10,000 standard operations/day", notes: "Sends, reads, and deletes count separately", verified: "2026-12-01" }
   - id: domains
     emoji: "🌐"
     name: "Domains, DNS & CDN"
@@ -381,7 +383,7 @@ alternatives:
   - { popular: "Algolia", free: "Meilisearch, Typesense (self-host)" }
   - { popular: "AWS", free: "Cloudflare, Render, Koyeb" }
   - { popular: "Stripe", free: "Lemon Squeezy, Paddle, Creem (merchant of record)" }
-  - { popular: "Heroku", free: "Render, Koyeb, Railway (credits)" }
+  - { popular: "Heroku", free: "Render, Koyeb, Railway (recurring usage credits)" }
   - { popular: "OpenAI API", free: "Gemini, Groq, Cerebras, Mistral" }
   - { popular: "Google Analytics", free: "PostHog, Umami, Cloudflare Web Analytics" }
 
