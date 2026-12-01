@@ -70,7 +70,7 @@ DNS / CDN      → Cloudflare
 代码与 CI      → GitHub + GitHub Actions
 ```
 
-**常见瓶颈：** Workers 连接 Postgres 时需要 Hyperdrive 或连接池；Supabase 免费项目长期不活跃后可能暂停；Vercel Hobby 不允许商业使用；密码重置邮件的每日额度可能很快耗尽。
+**常见瓶颈：** Workers 连接 Postgres 时需要 Hyperdrive 或连接池；Supabase 免费项目长期不活跃后可能暂停；Vercel Hobby 不允许商业使用；Resend 每天最多发送 100 封事务邮件。Cloudflare R2 需要开通订阅，超出免费额度的用量会收费。
 
 ## 🤖 $0 AI 技术栈
 
@@ -97,7 +97,7 @@ DNS            → Cloudflare
 表单           → Tally / Formspree
 ```
 
-对于小型网站，几乎没有明显瓶颈；大型网站最先遇到的通常是构建次数或构建时间限制。
+Cloudflare Pages 免费套餐每月可构建 500 次。GitHub Pages 适合托管文档或项目网站，其条款禁止托管线上商业网站、电子商务网站和商业 SaaS。
 
 ## 🔌 $0 API 技术栈
 
