@@ -610,6 +610,7 @@ If this saved you money, **give it a ⭐ on GitHub**. Know a great free service 
 * [free-for-dev](https://github.com/ripienaar/free-for-dev): the broad, community-maintained catalog
 * [Awesome Selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted)
 * [Public APIs](https://github.com/public-apis/public-apis)
+* [Free LLM API Hub](https://freellmapihub.com/): free tiers and trial credits of LLM APIs, each entry dated and linked to the provider's docs
 
 ---
 
