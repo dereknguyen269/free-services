@@ -163,7 +163,7 @@ Danh sách đầy đủ, giới hạn mới nhất và ngày xác minh được 
 - **Email:** Resend, Brevo, Mailgun, Amazon SES, Loops.
 - **AI & LLM:** Gemini, Groq, Cerebras, Mistral AI, OpenRouter, Hugging Face, GitHub Models, Workers AI.
 - **Analytics:** PostHog, Umami Cloud, Google Analytics, Cloudflare Web Analytics.
-- **Monitoring:** Sentry, Better Stack, UptimeRobot, Grafana Cloud, Telemetry Tracker, SolidPing.
+- **Monitoring:** Sentry, Better Stack, UptimeRobot, Grafana Cloud, Telemetry Tracker, SolidPing, LogBrew.
 - **Search / cache / queue:** Algolia, Tavily, Upstash Redis, Upstash QStash, Cloudflare KV, Cloudflare Queues.
 - **Công cụ phát triển:** GitHub, GitLab, Bitbucket, GitHub Actions, npm, Docker Hub, Codespaces, StackBlitz, CodeSandbox.
 - **Mobile và design:** Expo, React Native, Flutter, Firebase, Supabase, Figma, Canva, Excalidraw, Lucide.
