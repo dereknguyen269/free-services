@@ -223,6 +223,7 @@ categories:
       - { name: "Google Analytics", url: "https://analytics.google.com/", free: "🟢", limits: "Generous", notes: "Privacy and consent obligations apply", verified: "⏳" }
       - { name: "Cloudflare Web Analytics", url: "https://www.cloudflare.com/web-analytics/", free: "🟢", limits: "Free", notes: "Basic, cookie-less", verified: "⏳" }
       - { name: "Betterloop", url: "https://betterloopai.com/", free: "🟢⚡", limits: "1 project, 10,000 events/month, weekly analysis", notes: "No card. Public site check before signup. Commercial use on authorized sites. Raw events kept until project deletion.", card: false, verified: "2026-11-27" }
+      - { name: "A7s Analytics (A7s.ai)", url: "https://a7s.ai/docs/plans-and-limits", free: "🟢⚡", limits: "5 sites, 1 seat, 100K human PV/month (AI crawlers & custom events excluded up to 1M/mo each), 100 API/MCP queries/month, 1 funnel/site, 3 share links", notes: "No card; commercial use allowed on websites you own or are authorized to measure (no reselling); <2 KB MIT tracker (cookieless option); no sleep/expiry; 30-day raw retention, permanent daily totals; 7-day grace window over quota then pauses new ingest; payment connectors require paid Indie/Pro", card: false, verified: "2026-12-18" }
   - id: monitoring
     emoji: "🐛"
     name: "Monitoring & Error Tracking"
