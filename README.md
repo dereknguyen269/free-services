@@ -342,6 +342,7 @@ Many paid tools offer free plans for open source projects. Always check each ven
 | ------- | ---- | ------------------- | ----- | -------- |
 | [Algolia](https://www.algolia.com/) | 🟢⚡ | Monthly search request and record caps | Best hosted search UX | ⏳ |
 | [Tavily](https://tavily.com/) | 🟢⚡ | Monthly credit allowance | Search API for AI agents | ⏳ |
+| [Health Vietnam](https://healthvietnam.com/en/ai-agent) | 🟢⚡ | Free public OpenAPI 3.1 REST API, zero-auth Remote MCP (11 read-only tools), 16 browser calculators, rate-limited | No card, no signup; CC BY 4.0 directory/skills; educational reference only (avoid sending PHI) | 2026-12-18 |
 
 > 🏠 **Moved to self-host:** Meilisearch, Typesense, OpenSearch (hosted plans are paid or trial only).
 
