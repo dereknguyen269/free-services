@@ -34,7 +34,7 @@
 
 > 🌐 **Prefer browsing?** Use the [interactive searchable catalog](https://dereknguyen269.github.io/free-services/) backed by [`data/services.yaml`](data/services.yaml).
 >
-> 🤖 **Using an agent?** Point it to [`skills/free-services/SKILL.md`](skills/free-services/SKILL.md) to shortlist $0 services without treating stale quotas as verified. Install by copying `skills/free-services/` into your agent's skills directory, or supply the file as context; the agent must also have access to `data/services.yaml` and the web for current terms.
+> 🤖 **Using an agent?** Supply [`data/services.yaml`](data/services.yaml) and provider pricing pages as context when it creates a $0 shortlist. Agent recommendations should always be checked against current terms.
 
 ```bash
 git clone https://github.com/dereknguyen269/free-services.git
@@ -55,7 +55,18 @@ git clone https://github.com/dereknguyen269/free-services.git
 | 🧑‍💻 Side project | [$0 Side Project Stack](#-0-side-project-stack) |
 | 🐙 Open source project | [$0 Open Source Stack](#-0-open-source-stack) |
 
-Or browse by category: [Hosting](#-hosting) · [Databases](#-databases) · [Auth](#-authentication) · [Storage](#-storage) · [Email](#-email) · [AI](#-ai--llm) · [Analytics](#-analytics) · [Monitoring](#-monitoring--error-tracking) · [Search](#-search) · [Cache & Queues](#-cache--queues) · [Domains & DNS](#-domains-dns--cdn) · [Payments](#-payments) · [Dev Tools](#-developer-tools) · [Self-Host](#-self-host-only-free-software-not-free-hosting)
+| Browse services | Browse more |
+| -------------- | ------------ |
+| [Hosting](#-hosting) · [Databases](#-databases) · [Authentication](#-authentication) · [Storage](#-storage) · [Email](#-email) | [AI & LLM](#-ai--llm) · [Analytics](#-analytics) · [Monitoring](#-monitoring--error-tracking) · [Search](#-search) · [Cache & Queues](#-cache--queues) |
+| [Domains, DNS & CDN](#-domains-dns--cdn) · [Security](#-security) · [Developer Tools](#-developer-tools) · [Mobile](#-mobile) · [Design](#-design) | [Payments](#-payments) · [Marketing & Launch](#-marketing--launch) · [Forms & Feedback](#-forms--feedback) · [Automation](#-automation) |
+| [Self-Host Only](#-self-host-only-free-software-not-free-hosting) · [Free Alternatives](#-free-alternatives) | [$0 Startup Checklist](#-0-startup-checklist) · [Free Doesn't Mean Unlimited](#-free-doesnt-mean-unlimited) |
+
+| Project resources | Details |
+| ---------------- | ------- |
+| [Interactive catalog](https://dereknguyen269.github.io/free-services/) | Searchable catalog built from `data/services.yaml` |
+| [How this list stays accurate](#-how-this-list-stays-accurate) | Verification policy and stale-tier reporting |
+| [Contributing](CONTRIBUTING.md) | Submission template and pull request checklist |
+| [Roadmap](ROADMAP.md) | Planned catalog improvements |
 
 ---
 
