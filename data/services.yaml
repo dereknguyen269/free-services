@@ -241,6 +241,7 @@ categories:
     services:
       - { name: "Algolia", url: "https://www.algolia.com/", free: "🟢⚡", limits: "Monthly search request and record caps", notes: "Best hosted search UX", verified: "⏳" }
       - { name: "Tavily", url: "https://tavily.com/", free: "🟢⚡", limits: "Monthly credit allowance", notes: "Search API for AI agents", verified: "⏳" }
+      - { name: "Health Vietnam", url: "https://healthvietnam.com/en/ai-agent", free: "🟢⚡", limits: "Free public REST API (OpenAPI 3.1), zero-auth Remote MCP (11 read-only tools), 16 browser calculators, rate-limited", notes: "No card, no signup; CC BY 4.0 directory/skills; educational reference only (avoid sending PHI)", verified: "2026-12-18", card: false }
   - id: cache-queues
     emoji: "⚡"
     name: "Cache & Queues"
