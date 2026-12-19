@@ -162,7 +162,7 @@ CI/CD          → GitHub Actions
 - **存储：** Cloudflare R2、Supabase Storage、Backblaze B2、Cloudinary。
 - **邮件：** Resend、Brevo、Mailgun、Amazon SES、Loops。
 - **AI 与 LLM：** Gemini、Groq、Cerebras、Mistral AI、OpenRouter、Hugging Face、GitHub Models、Workers AI。
-- **分析与监控：** PostHog、Umami Cloud、Google Analytics、Sentry、Better Stack、UptimeRobot、Grafana Cloud、Telemetry Tracker、SolidPing。
+- **分析与监控：** PostHog、Umami Cloud、Google Analytics、Sentry、Better Stack、UptimeRobot、Grafana Cloud、Telemetry Tracker、SolidPing、LogBrew。
 - **搜索、缓存与队列：** Algolia、Tavily、Upstash Redis、Upstash QStash、Cloudflare KV、Cloudflare Queues。
 - **开发工具：** GitHub、GitLab、Bitbucket、GitHub Actions、npm、Docker Hub、Codespaces、StackBlitz、CodeSandbox。
 - **移动与设计：** Expo、React Native、Flutter、Firebase、Supabase、Figma、Canva、Excalidraw、Lucide。
