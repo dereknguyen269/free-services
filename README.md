@@ -316,6 +316,7 @@ Many paid tools offer free plans for open source projects. Always check each ven
 | [Google Analytics](https://analytics.google.com/) | 🟢 | Generous | Privacy and consent obligations apply | ⏳ |
 | [Cloudflare Web Analytics](https://www.cloudflare.com/web-analytics/) | 🟢 | Free | Basic, cookie-less | ⏳ |
 | [Betterloop](https://betterloopai.com/) | 🟢⚡ | 1 project, 10,000 events/month, weekly analysis | No card. Public site check before signup. Commercial use on authorized sites. Raw events kept until project deletion. | 2026-11-27 |
+| [A7s Analytics (A7s.ai)](https://a7s.ai/docs/plans-and-limits) | 🟢⚡ | 5 sites, 1 seat, 100K human PV/month (AI crawlers & custom events excluded up to 1M/mo each), 100 API/MCP queries/month, 1 funnel/site, 3 share links | No card; commercial use allowed on websites you own or are authorized to measure (no reselling); <2 KB MIT tracker (cookieless option); no sleep/expiry; 30-day raw retention, permanent daily totals; 7-day grace window over quota then pauses new ingest; payment connectors require paid Indie/Pro | 2026-12-18 |
 
 > 🏠 **Moved to self-host:** Plausible (paid hosted, free only if you self-host).
 
