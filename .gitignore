@@ -1,2 +1,8 @@
 # build artifact — copied from data/ by the Pages workflow
 site/data/
+
+# Python review tooling
+__pycache__/
+*.py[cod]
+review.json
+review.md
