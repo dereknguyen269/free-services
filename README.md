@@ -482,6 +482,7 @@ Many paid tools offer free plans for open source projects. Always check each ven
 * [LinkedIn](https://www.linkedin.com/)
 * [Beehiiv](https://www.beehiiv.com/): newsletters, free up to a subscriber cap
 * [Kit (ConvertKit)](https://kit.com/): newsletters, free up to a subscriber cap
+* [FinderLaunch](https://finderlaunch.com/): free product launch, goes live 65+ days after submitting; no card
 
 ---
 

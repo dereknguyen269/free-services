@@ -342,6 +342,7 @@ categories:
       - { name: "LinkedIn", url: "https://www.linkedin.com/" }
       - { name: "Beehiiv", url: "https://www.beehiiv.com/", limits: "newsletters, free up to a subscriber cap" }
       - { name: "Kit (ConvertKit)", url: "https://kit.com/", limits: "newsletters, free up to a subscriber cap" }
+      - { name: "FinderLaunch", url: "https://finderlaunch.com/", limits: "free product launch, goes live 65+ days after submitting; no card", card: false, verified: "2026-12-22" }
   - id: forms
     emoji: "📨"
     name: "Forms & Feedback"
