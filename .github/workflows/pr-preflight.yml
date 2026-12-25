@@ -1,0 +1,46 @@
+name: Service contribution preflight
+on:
+  pull_request_target:
+    branches: [main]
+    types: [opened, reopened, synchronize, edited, ready_for_review]
+permissions:
+  contents: read
+  pull-requests: read
+concurrency:
+  group: service-review-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+jobs:
+  preflight:
+    name: Catalog preflight (not fact verification)
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      # SECURITY: execute only the trusted base version. Do not checkout PR code,
+      # interpolate PR fields into shell, or fetch URLs found in PR content.
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.pull_request.base.sha }}
+          fetch-depth: 0
+          persist-credentials: false
+          submodules: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -m pip install --disable-pip-version-check pyyaml==6.0.3
+      - name: Inspect candidate data as Git blobs
+        run: |
+          set +e
+          python scripts/review_pr.py --event "$GITHUB_EVENT_PATH" --json review.json --markdown review.md
+          result=$?
+          if [ -f review.md ]; then cat review.md >> "$GITHUB_STEP_SUMMARY"; fi
+          exit "$result"
+      - name: Save evidence packet
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: review-evidence
+          path: |
+            review.json
+            review.md
+          if-no-files-found: ignore
+          retention-days: 14

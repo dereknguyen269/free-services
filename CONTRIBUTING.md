@@ -200,3 +200,31 @@ Please keep discussions factual and respectful. Do not share private account inf
 ## Reporting outdated information
 
 If you do not want to submit a code change, [open an issue](https://github.com/dereknguyen269/free-services/issues) with the submission template and a current official source. Reports with a URL and verification date are much easier to act on than reports that only say “this is no longer free.”
+
+### Automated preflight and independent verification
+
+For a full clone on your computer:
+
+```bash
+python3 -m pip install pyyaml==6.0.3
+python3 scripts/review_pr.py --pr 30 --json review.json --markdown review.md
+```
+
+Use the PR number you want to review. The public GitHub API is used for PR
+metadata; the tool fetches the exact head as Git data without checking it out.
+A shallow clone needs full history (`git fetch --unshallow origin`) for the merge
+base. To review already-fetched revisions without contacting GitHub, use
+`--base BASE --head HEAD --body pr-body.txt`.
+
+The **Service contribution preflight** GitHub Actions check runs the trusted base
+checker, not contributor code. It checks changed service entries, duplicate
+names/URLs, date/card fields, README mirrors, and evidence completeness.
+BLOCK findings fail the check; REVIEW findings require human judgment.
+The report and evidence packet appear in the job summary/artifact. A green
+preflight is **not** proof of pricing or eligibility. No URLs supplied by
+contributors are fetched by CI, and the check does not publish comments or merge.
+
+For actual fact-checking, use the
+[`free-services-review` agent skill](skills/free-services-review/SKILL.md) with
+the evidence packet and current official provider pricing/limits/terms. A
+maintainer decides whether to request changes or approve after source verification.
