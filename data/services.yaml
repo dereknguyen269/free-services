@@ -135,6 +135,7 @@ categories:
       - { name: "Fly.io", url: "https://fly.io/", type: "Cloud", free: "🔵", limits: "Pay-as-you-go for new accounts, no standing free plan", card: true, verified: "⏳" }
       - { name: "Prisma Compute", url: "https://www.prisma.io/pricing", type: "TypeScript apps", free: "🟢⚡😴", limits: "1M requests, 4 vCPU-hours, 360 GB-hours of memory, and 10 GB outbound bandwidth per month", card: false, verified: "2026-12-01", notes: "Scales to zero when idle" }
       - { name: "deed.page", url: "https://deed.page/pricing", type: "Static (HTTP API / MCP)", free: "🟢⚡", limits: "25 sites, 25 MB per site, 60 publishes/hour; one HTTP request publishes, no account or build step", notes: "Static files only. Sites do not expire or sleep", card: false, verified: "2026-10-23" }
+      - { name: "Simafri Free VPS", url: "https://www.simafri.com/en/free-vps/", type: "VPS (root, Docker)", free: "🟢⚡", limits: "One VPS per domain name: 0.5 vCPU, 512 MB RAM + 1 GB swap, 5 GB NVMe, public IPv6; websites also served over IPv4 through a shared front end", notes: "Project review, domain check and waiting list before activation. The home page must display a \"Powered by Simafri VPS\" link, or the server is suspended. No sleep, no end date", card: false, verified: "2026-12-23" }
   - id: databases
     emoji: "💾"
     name: "Databases"
