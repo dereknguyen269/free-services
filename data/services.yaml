@@ -269,6 +269,7 @@ categories:
       - { name: "Snyk", url: "https://snyk.io/", free: "🟢⚡", limits: "Limited scans/month on free plan", verified: "⏳" }
       - { name: "GitHub code scanning + Dependabot", url: "https://github.com/security/advanced-security", free: "🟢", limits: "Free for public repos only", verified: "⏳" }
       - { name: "Socket", url: "https://socket.dev/", free: "🟢⚡", limits: "Dependency supply-chain scanning", verified: "⏳" }
+      - { name: "NetAPI", url: "https://netapi.com/", free: "🟢⚡", limits: "Domain/IP blocklist checks over API or MCP: 1,000/day without an account, 50 DNS/WHOIS lookups/day with a free account", verified: "2026-12-24" }
   - id: devtools
     emoji: "🧑‍💻"
     name: "Developer Tools"
