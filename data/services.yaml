@@ -285,6 +285,7 @@ categories:
           - { name: "GitLab CI/CD", url: "https://docs.gitlab.com/ee/ci/", limits: "monthly compute minutes" }
           - { name: "CircleCI", url: "https://circleci.com/", limits: "monthly credits" }
           - { name: "Buildkite", url: "https://buildkite.com/", limits: "free tier for small teams" }
+          - { name: "Zipline", url: "https://zipline.fast/", free: "🟢⚡", limits: "12,000 vCPU-minutes a month for GitHub Actions jobs, on any runner size from 2 to 64 vCPU (Linux x64)", card: false, verified: "2026-12-27" }
       - name: "Package Registries"
         services:
           - { name: "npm", url: "https://www.npmjs.com/" }
