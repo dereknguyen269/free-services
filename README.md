@@ -415,6 +415,7 @@ Many paid tools offer free plans for open source projects. Always check each ven
 * [GitLab CI/CD](https://docs.gitlab.com/ee/ci/): monthly compute minutes
 * [CircleCI](https://circleci.com/): monthly credits
 * [Buildkite](https://buildkite.com/): free tier for small teams
+* [Zipline](https://zipline.fast/): 12,000 vCPU-minutes a month for GitHub Actions jobs, on any runner size from 2 to 64 vCPU (Linux x64), no card
 
 ## Package Registries
 
