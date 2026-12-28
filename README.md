@@ -629,6 +629,7 @@ If this saved you money, **give it a ⭐ on GitHub**. Know a great free service 
 * [Awesome Selfhosted](https://github.com/awesome-selfhosted/awesome-selfhosted)
 * [Public APIs](https://github.com/public-apis/public-apis)
 * [Free LLM API Hub](https://freellmapihub.com/): free tiers and trial credits of LLM APIs, each entry dated and linked to the provider's docs
+* [Agent Parts MCP plans and fees](https://agentparts.dev/data/mcp-costs/): check which MCP tasks fit a free plan and whether the provider charges an extra fee, with links to its terms
 
 ---
 
