@@ -398,6 +398,7 @@ Many paid tools offer free plans for open source projects. Always check each ven
 | [Snyk](https://snyk.io/) | 🟢⚡ | Limited scans/month on free plan | ⏳ |
 | [GitHub code scanning + Dependabot](https://github.com/security/advanced-security) | 🟢 | Free for **public** repos only | ⏳ |
 | [Socket](https://socket.dev/) | 🟢⚡ | Dependency supply-chain scanning | ⏳ |
+| [NetAPI](https://netapi.com/) | 🟢⚡ | Blocklist checks without an account: 30/min, 1,000/day. Free account: 60/min, 5,000/day, plus 50 domain/IP lookups/day. API and MCP share the quotas. Open datasets and check results are CC BY 4.0, lookup results fall under [section 4.2 of the terms](https://netapi.com/tos/) | 2026-12-31 |
 
 ---
 
