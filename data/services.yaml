@@ -344,6 +344,7 @@ categories:
       - { name: "LinkedIn", url: "https://www.linkedin.com/" }
       - { name: "Beehiiv", url: "https://www.beehiiv.com/", limits: "newsletters, free up to a subscriber cap" }
       - { name: "Kit (ConvertKit)", url: "https://kit.com/", limits: "newsletters, free up to a subscriber cap" }
+      - { name: "FinderLaunch", url: "https://finderlaunch.com/", limits: "free product launch with a dofollow link; goes live on a date you pick, 65 or more days after submitting (varies with demand)", notes: "Account required, no card. Commercial products allowed. No adult, gambling or random stranger chat products. Listings stay up after launch day, but there is no retention guarantee.", card: false, verified: "2026-12-31" }
   - id: forms
     emoji: "📨"
     name: "Forms & Feedback"

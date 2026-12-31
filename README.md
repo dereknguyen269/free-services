@@ -484,6 +484,7 @@ Many paid tools offer free plans for open source projects. Always check each ven
 * [LinkedIn](https://www.linkedin.com/)
 * [Beehiiv](https://www.beehiiv.com/): newsletters, free up to a subscriber cap
 * [Kit (ConvertKit)](https://kit.com/): newsletters, free up to a subscriber cap
+* [FinderLaunch](https://finderlaunch.com/): free product launch with a dofollow link; goes live on a date you pick, 65 or more days after submitting (varies with demand). Account required, no card. Commercial products allowed. No adult, gambling or random stranger chat products. Listings stay up after launch day, but there is no retention guarantee
 
 ---
 
