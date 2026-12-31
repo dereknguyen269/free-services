@@ -213,7 +213,7 @@ Many paid tools offer free plans for open source projects. Always check each ven
 | [Fly.io](https://fly.io/) | Cloud | 🔵 | Pay-as-you-go for new accounts, no standing free plan | 💳 | ⏳ |
 | [Prisma Compute](https://www.prisma.io/pricing) | TypeScript apps | 🟢⚡😴 | 1M requests, 4 vCPU-hours, 360 GB-hours of memory, and 10 GB outbound bandwidth per month. Scales to zero when idle | ❌ | 2026-12-01 |
 | [deed.page](https://deed.page/pricing) | Static (HTTP API / MCP) | 🟢⚡ | 25 sites, 25 MB per site, 60 publishes/hour; one HTTP request publishes, no account or build step; sites do not expire or sleep | ❌ | 2026-10-23 |
-| [Simafri Free VPS](https://www.simafri.com/en/free-vps/) | VPS (root, Docker) | 🟢⚡ | One VPS per domain name: 0.5 vCPU, 512 MB RAM + 512 MB swap, 3 GB NVMe, public IPv6, websites also served over IPv4 through a shared front end. Project review and waiting list; the home page must display a "Powered by Simafri VPS" link | ❌ | 2026-12-26 |
+| [Simafri Free VPS](https://www.simafri.com/en/free-vps/) | VPS (root, Docker) | 🟢⚡ | One VPS per domain name: 0.5 vCPU, 512 MB RAM + 512 MB swap, 3 GB NVMe, public IPv6, websites also served over IPv4 through a shared front end. Project review and waiting list. A paid domain name is required: free domains and third-party subdomains are not accepted. 100 GB of outbound traffic per month, then reduced speed until the next month. Commercial use is allowed for the accepted project. The home page must display a "Powered by Simafri VPS" link and stay open to search and AI crawlers; if the link is missing, 7 days' notice, then suspension, then deletion of the server and its data 7 days later. No availability commitment, and no backup restoration on request: keep your own copies. | ❌ | 2026-12-26 |
 
 ---
 
