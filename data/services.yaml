@@ -269,7 +269,7 @@ categories:
       - { name: "Snyk", url: "https://snyk.io/", free: "🟢⚡", limits: "Limited scans/month on free plan", verified: "⏳" }
       - { name: "GitHub code scanning + Dependabot", url: "https://github.com/security/advanced-security", free: "🟢", limits: "Free for public repos only", verified: "⏳" }
       - { name: "Socket", url: "https://socket.dev/", free: "🟢⚡", limits: "Dependency supply-chain scanning", verified: "⏳" }
-      - { name: "NetAPI", url: "https://netapi.com/", free: "🟢⚡", limits: "Domain/IP blocklist checks over API or MCP: 1,000/day without an account, 50 DNS/WHOIS lookups/day with a free account", verified: "2026-12-24" }
+      - { name: "NetAPI", url: "https://netapi.com/", free: "🟢⚡", limits: "Blocklist checks without an account: 30/min, 1,000/day. Free account: 60/min, 5,000/day, plus 50 domain/IP lookups/day", card: false, verified: "2026-12-31", notes: "API and MCP share the quotas. Open datasets and check results are CC BY 4.0, domain/IP lookup results fall under section 4.2 of the terms (https://netapi.com/tos/)" }
   - id: devtools
     emoji: "🧑‍💻"
     name: "Developer Tools"
