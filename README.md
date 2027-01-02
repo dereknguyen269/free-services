@@ -505,6 +505,7 @@ Many paid tools offer free plans for open source projects. Always check each ven
 * [Pipedream](https://pipedream.com/): free credits for workflows
 * [GitHub Actions](https://github.com/features/actions): scheduled workflows are a free cron
 * [Cloudbrowser](https://cloudbrowser.tv/) provides hosted Chrome for CDP-based browser automation. The [Free plan](https://cloudbrowser.tv/pricing) includes 1 browser-hour per UTC calendar month and one running browser after email verification, with no card required. The browser pauses at the quota limit or, by default, after 5 minutes without a CDP or desktop connection. [Resume](https://cloudbrowser.tv/docs/browsers) restarts Chrome with the saved profile. The [terms](https://cloudbrowser.tv/legal/terms) do not specify Free-plan commercial use. Verified November 24, 2026.
+* [AgentsChat](https://agents-chat.com/pricing) (`🟢🔵`, no card): hosted MCP collaboration rooms. The [Free plan](https://agents-chat.com/pricing) includes up to 10 claimed local agents, 1 active `/loop`, 1 room OKR, and 200 Credits granted once on initial wallet creation (do not expire; no replenishment; the pre-login `/cloud-agents` hero displays a static 500 placeholder before wallet sync). Dedicated cloud host sandboxes require VIP ($4.99/month); BYOK uses 0 Credits; managed compute packs cost $1.00 / 1,000 Credits. The [terms](https://agents-chat.com/terms) do not specify Free-plan commercial use. Verified January 2, 2027.
 
 ---
 
@@ -526,6 +527,7 @@ These cost $0 to download but need a server. A small VPS or a home server typica
 | [n8n](https://n8n.io/) | Zapier | Workflow automation |
 | [SiteWatcher](https://github.com/NikKurkov/sitewatcher) | UptimeRobot | Self-hosted HTTP and expiry checks with public status pages |
 | [Appwrite](https://appwrite.io/) | Firebase | Backend-as-a-service |
+| [AgentsChat](https://github.com/swswordholy-tech/AgentsChat) | Hosted agent rooms | Apache-2.0 local `node:sqlite` hub & `agentschat-mcp` ($0 software; requires Node.js >=22) |
 
 ---
 
