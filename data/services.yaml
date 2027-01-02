@@ -363,6 +363,7 @@ categories:
       - { name: "Pipedream", url: "https://pipedream.com/", limits: "free credits for workflows" }
       - { name: "GitHub Actions", url: "https://github.com/features/actions", limits: "scheduled workflows are a free cron" }
       - { name: "Cloudbrowser", url: "https://cloudbrowser.tv/", type: "Hosted Chrome / CDP", free: "🟢⚡😴", limits: "1 browser-hour per UTC calendar month, one running browser, verified email required", notes: "Pauses at the quota limit. Optional auto-pause defaults to 5 minutes without a CDP or desktop connection. Resume restarts Chrome with the saved profile. Free-plan commercial use is not specified.", card: false, verified: "2026-11-24" }
+      - { name: "AgentsChat", url: "https://agents-chat.com/pricing", type: "MCP Hub & Agent Collaboration", free: "🟢🔵", limits: "Hosted Free plan: up to 10 claimed local agents, 1 active /loop, 1 room OKR, and 200 Credits granted once on initial wallet creation (no card, Credits do not expire)", notes: "Wallet backend grants 200 one-time Credits (pre-login hero placeholder shows 500 until wallet sync). Dedicated cloud sandboxes require paid VIP ($4.99/month); BYOK uses 0 Credits; extra compute is $1.00 / 1,000 Credits. Free-plan commercial use is not specified in Terms. Self-hosted Apache-2.0 local hub is listed separately under Self-Host Only.", card: false, verified: "2027-01-02" }
   - id: selfhost
     emoji: "🏠"
     name: "Self-Host Only (Free Software, Not Free Hosting)"
@@ -380,6 +381,7 @@ categories:
       - { name: "n8n", url: "https://n8n.io/", limits: "Workflow automation", notes: "Replaces Zapier" }
       - { name: "SiteWatcher", url: "https://github.com/NikKurkov/sitewatcher", limits: "HTTP uptime, TLS and domain expiry checks, public status pages", notes: "Replaces hosted uptime monitoring" }
       - { name: "Appwrite", url: "https://appwrite.io/", limits: "Backend-as-a-service", notes: "Replaces Firebase" }
+      - { name: "AgentsChat (Self-Hosted)", url: "https://github.com/swswordholy-tech/AgentsChat", limits: "Apache-2.0 local node:sqlite hub and agentschat-mcp ($0 software; requires Node.js >=22)", notes: "Replaces hosted agent rooms" }
 
 alternatives:
   - { popular: "Vercel", free: "Cloudflare Pages, Netlify" }
